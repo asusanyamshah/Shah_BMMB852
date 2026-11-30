@@ -1,0 +1,6 @@
+"category","genes"
+"significant in both",148
+"edgeR only",3
+"DESeq2 only",41
+"significant in neither",19808
+"identical call (TP/FP/TN/FN)",19956
