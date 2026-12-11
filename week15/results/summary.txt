@@ -1,0 +1,55 @@
+genes in file: 78733, tested after filterByExpr: 12752
+DE genes at FDR < 0.05: 2563 (1439 up in Dex, 1124 down in Dex)
+DE genes with |log2FC| > 1: 685
+CRISPLD2:
+                 id     name logFC logCPM     FDR
+ ENSG00000103196.14 CRISPLD2  2.63   7.09 1.6e-07
+significant terms, up in Dex: 274 (GO:BP=151, GO:CC=38, GO:MF=5, KEGG=49, REAC=31)
+significant terms, down in Dex: 178 (GO:BP=125, GO:CC=16, GO:MF=10, KEGG=16, REAC=11)
+top terms, up in Dex:
+ source    term_id                          term_name  p_value
+  GO:CC GO:0071944                     cell periphery 1.53e-32
+  GO:BP GO:0048856   anatomical structure development 3.07e-23
+  GO:CC GO:0005886                    plasma membrane 5.00e-23
+  GO:BP GO:0032502              developmental process 1.16e-21
+  GO:BP GO:0023052                          signaling 5.95e-21
+  GO:BP GO:0007154                 cell communication 2.59e-20
+  GO:BP GO:0032501   multicellular organismal process 6.29e-19
+  GO:BP GO:0009653 anatomical structure morphogenesis 1.08e-18
+  GO:BP GO:0007165                signal transduction 1.27e-18
+  GO:BP GO:0007155                      cell adhesion 3.49e-17
+ intersection_size
+               514
+               560
+               457
+               593
+               565
+               563
+               594
+               306
+               527
+               184
+top terms, down in Dex:
+ source    term_id                          term_name  p_value
+  GO:BP GO:0032501   multicellular organismal process 4.10e-20
+  GO:CC GO:0071944                     cell periphery 4.19e-16
+  GO:BP GO:0048731                 system development 4.66e-16
+  GO:BP GO:0007275 multicellular organism development 3.24e-14
+  GO:BP GO:0030154               cell differentiation 2.27e-13
+  GO:BP GO:0048869     cellular developmental process 2.42e-13
+  GO:CC GO:0031012               extracellular matrix 3.15e-12
+  GO:CC GO:0030312   external encapsulating structure 3.15e-12
+  GO:BP GO:0007154                 cell communication 5.18e-12
+  GO:BP GO:0048856   anatomical structure development 1.17e-11
+ intersection_size
+               488
+               376
+               330
+               365
+               331
+               331
+                55
+                55
+               429
+               417
+files: results/de_results.csv, results/enrichment.csv, results/enrichment.png, results/enrichment.pdf, results/summary.txt

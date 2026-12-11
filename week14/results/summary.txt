@@ -1,0 +1,27 @@
+samples matched on design column: sample
+genes in file: 2928, kept after filterByExpr: 1797
+library sizes (millions): NT1=0.76, NT2=0.77, NT3=0.72, NaP1=0.80, NaP2=0.80, NaP3=0.80
+PCA on 500 genes: PC1 91.2%, PC2 4.4%, PC3 1.8%
+PC1/PC2 coordinates:
+  NT1 (NT): -21.9, 5.0
+  NT2 (NT): -22.3, 4.7
+  NT3 (NT): -22.6, -9.6
+  NaP1 (NaP): 22.3, -1.8
+  NaP2 (NaP): 21.4, 1.3
+  NaP3 (NaP): 23.0, 0.4
+DE genes at FDR < 0.05: 972 (476 higher in NaP, 496 higher in NT); heatmap shows 972
+DE genes with |log2FC| > 1: 492
+sample correlation (log2 CPM): within groups mean 0.9825 (min 0.9745), between groups mean 0.8608 (min 0.8534)
+top 10 DE genes:
+               id             name logFC logCPM      FDR
+ SAUSA300_RS05720              hyl -4.89  13.62 2.06e-11
+ SAUSA300_RS08885             thrS -5.55  12.05 2.06e-11
+ SAUSA300_RS13060              sbi -4.34  10.81 3.22e-11
+ SAUSA300_RS01370             lrgB -4.91  13.49 6.19e-11
+ SAUSA300_RS09360             ribB -4.72   9.52 1.89e-10
+ SAUSA300_RS10850             lukH -4.33   7.99 1.89e-10
+ SAUSA300_RS06645 SAUSA300_RS06645 -3.75   9.51 2.30e-10
+ SAUSA300_RS06650             thrC -3.63   9.77 2.30e-10
+ SAUSA300_RS07250             tdcB -4.92   9.13 3.93e-10
+ SAUSA300_RS09605             splD -6.68   7.03 5.38e-10
+files: results/pca.png, results/pca.pdf, results/heatmap.png, results/heatmap.pdf, results/de_results.csv, results/summary.txt
